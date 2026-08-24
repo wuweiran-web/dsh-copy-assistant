@@ -1,0 +1,22 @@
+{
+  "name": "dsh-copy-assistant",
+  "version": "0.1.0",
+  "description": "Add a right-click copy/paste context menu and click/drag-to-copy for images to the DSH Desktop renderer. Host-side plugin that injects a small DOM script into the served index.html; no bundled app files are modified.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "license": "MIT"
+}

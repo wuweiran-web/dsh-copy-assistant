@@ -1,0 +1,7 @@
+# dsh-copy-assistant profile patch layer: one loader entry for the plugin
+# package. The host entry (lib/index.js) injects the DOM enhancement script
+# into every served index.html so the DSH Desktop renderer gets the
+# right-click copy/paste menu and image click/drag copy behavior.
+- insert:
+    - id: copy-assistant
+      name: 'dsh-copy-assistant'
